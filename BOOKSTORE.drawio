@@ -1,0 +1,40 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36" version="29.2.3">
+  <diagram name="Page-1" id="m1a1jRcJlkTFdO7YeAcd">
+    <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="W9G5wO5Dlvsqk8-cdCRR-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="&lt;b&gt;&lt;font style=&quot;font-size: 28px;&quot;&gt;BOOKSTORE ENTITY RELATIONAL DIAGRAM&lt;/font&gt;&lt;/b&gt;" vertex="1">
+          <mxGeometry height="80" width="640" x="94" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="W9G5wO5Dlvsqk8-cdCRR-6" edge="1" parent="1" source="W9G5wO5Dlvsqk8-cdCRR-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="W9G5wO5Dlvsqk8-cdCRR-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="W9G5wO5Dlvsqk8-cdCRR-2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Customers" vertex="1">
+          <mxGeometry height="80" width="170" x="80" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="W9G5wO5Dlvsqk8-cdCRR-7" edge="1" parent="1" source="W9G5wO5Dlvsqk8-cdCRR-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="W9G5wO5Dlvsqk8-cdCRR-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="W9G5wO5Dlvsqk8-cdCRR-3" parent="1" style="rhombus;whiteSpace=wrap;html=1;" value="purchases" vertex="1">
+          <mxGeometry height="80" width="100" x="380" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="W9G5wO5Dlvsqk8-cdCRR-4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Books" vertex="1">
+          <mxGeometry height="80" width="156" x="614" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="W9G5wO5Dlvsqk8-cdCRR-8" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;b&gt;1:M&lt;/b&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="240" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="W9G5wO5Dlvsqk8-cdCRR-9" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;b&gt;1:M&lt;/b&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="554" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="W9G5wO5Dlvsqk8-cdCRR-10" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;b&gt;M:N&lt;/b&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="400" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="W9G5wO5Dlvsqk8-cdCRR-11" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="&lt;b&gt;&lt;font style=&quot;font-size: 18px;&quot;&gt;LOGICAL RELATIONAL MODEL&lt;/font&gt;&lt;/b&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-size: 18px;&quot;&gt;&lt;b&gt;Customers(&lt;u&gt;cust_id,&lt;/u&gt;&amp;nbsp;name, address, email, phone_no)&lt;/b&gt;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-size: 18px;&quot;&gt;&lt;b&gt;Books(IBSN, title, author, genre, publication date)&lt;/b&gt;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-size: 18px;&quot;&gt;&lt;b&gt;Purchases(#cut_id, #IBSN, purch_id, price, quantity, date_of_purchase)&lt;/b&gt;&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="150" width="670" x="90" y="440" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
